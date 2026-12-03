@@ -73,3 +73,10 @@ build/*.js
 !examples/Dashboard/Tabulator/Tabulator Examples.eez-project-runtime-settings
 
 examples/Dashboard/country-by-capital-city-1.csv
+
+# Files generated when an example project is built in EEZ Studio
+# (the build destination folders of the projects and the Full Sim output)
+examples/LVGL/src/ui/
+examples/EEZ-GUI/src/gui/
+examples/Dashboard/gui/
+.docker-build-output/
