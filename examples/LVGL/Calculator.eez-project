@@ -2212,25 +2212,25 @@
               "objID": "equals-add-0001-0000-00000000",
               "condition": "operator == \"+\"",
               "outputName": "ADD",
-              "outputValue": "operand + Flow.parseFloat(display)"
+              "outputValue": "operand + Flow.parseDouble(display)"
             },
             {
               "objID": "equals-sub-0001-0000-00000000",
               "condition": "operator == \"-\"",
               "outputName": "SUB",
-              "outputValue": "operand - Flow.parseFloat(display)"
+              "outputValue": "operand - Flow.parseDouble(display)"
             },
             {
               "objID": "equals-mul-0001-0000-00000000",
               "condition": "operator == \"*\"",
               "outputName": "MUL",
-              "outputValue": "operand * Flow.parseFloat(display)"
+              "outputValue": "operand * Flow.parseDouble(display)"
             },
             {
               "objID": "equals-div-0001-0000-00000000",
               "condition": "operator == \"/\"",
               "outputName": "DIV",
-              "outputValue": "Flow.parseFloat(display) != 0\n? operand / Flow.parseFloat(display)\n: 0"
+              "outputValue": "Flow.parseDouble(display) != 0\n? operand / Flow.parseDouble(display)\n: 0"
             }
           ]
         },
@@ -2245,7 +2245,7 @@
             {
               "objID": "result-input-01-0000-00000000",
               "name": "result",
-              "type": "float"
+              "type": "double"
             }
           ],
           "customOutputs": [],
@@ -2254,7 +2254,7 @@
             {
               "objID": "result-disp-001-0000-00000000",
               "variable": "display",
-              "value": "result"
+              "value": "Math.round(result, 10)"
             },
             {
               "objID": "result-newn-001-0000-00000000",
@@ -2318,7 +2318,7 @@
             {
               "objID": "percent-entry-1-0000-00000000",
               "variable": "display",
-              "value": "Flow.parseFloat(display) / 100"
+              "value": "Math.round(Flow.parseDouble(display) / 100, 10)"
             }
           ]
         },
@@ -2354,7 +2354,7 @@
             {
               "objID": "e2758120-2dc1-4146-d351-18eaccaa1476",
               "variable": "operand",
-              "value": "Flow.parseFloat(display)"
+              "value": "Flow.parseDouble(display)"
             },
             {
               "objID": "c1c35cae-5c06-4686-e660-95e734091f56",
@@ -2581,7 +2581,7 @@
         {
           "objID": "var-operand-001-0000-00000000",
           "name": "operand",
-          "type": "float",
+          "type": "double",
           "defaultValue": "0",
           "persistent": false,
           "native": false
